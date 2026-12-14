@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://atlasgroupholdings.github.io/homesafety/sitemap.xml
+Sitemap: https://wnygrabbars.com/sitemap.xml
